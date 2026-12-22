@@ -1,0 +1,15 @@
+[submodule "06-Repo/charbaby"]
+	path = 06-Repo/charbaby
+	url = https://github.com/directed-games/charbaby
+[submodule "06-Repo/humanoit"]
+	path = 06-Repo/humanoit
+	url = https://github.com/azakhary/humanoit
+[submodule "06-Repo/mesh-2-hair"]
+	path = 06-Repo/mesh-2-hair
+	url = https://github.com/vibegameengine/mesh-2-hair
+[submodule "06-Repo/handcraft"]
+	path = 06-Repo/handcraft
+	url = https://github.com/kevintngo/handcraft
+[submodule "06-Repo/squirrel-view"]
+	path = 06-Repo/squirrel-view
+	url = https://github.com/Zambrini/squirrel-view-opus-5-6

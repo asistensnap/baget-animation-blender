@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Studio Bu Yati</title>
+<style>
+:root{--k:#e9e2d6;--p:#fbf8f2;--t:#33251e;--s:#7a675b;--g:#d9cdbd;--h:#66713a}
+*{box-sizing:border-box}html,body{margin:0;height:100%}body{display:grid;grid-template-columns:1fr 300px;background:var(--k);color:var(--t);font:15px/1.4 "Segoe UI",system-ui,sans-serif}
+#layar{min-width:0;min-height:0;height:100vh;overflow:hidden}#layar canvas{display:block;touch-action:none}
+aside{height:100vh;overflow-y:auto;background:var(--p);border-left:1px solid var(--g);padding:20px 18px}
+h1{font-size:21px;margin:0 0 2px}h2{font-size:14px;margin:20px 0 8px}p{margin:0;color:var(--s);font-size:13px}
+.baris{display:flex;flex-wrap:wrap;gap:6px}button,.berkas{font:inherit;font-size:14px;padding:7px 11px;border:1px solid var(--g);border-radius:7px;background:#fff;color:var(--t);cursor:pointer}
+button:hover,.berkas:hover{border-color:var(--h)}button[aria-pressed=true]{background:var(--h);border-color:var(--h);color:#fff}button:focus-visible,.berkas:focus-within,select:focus-visible,input:focus-visible{outline:2px solid var(--h);outline-offset:2px}
+label.c{display:flex;gap:8px;align-items:center;padding:4px 0}label.g{display:grid;grid-template-columns:76px 1fr 44px;gap:8px;align-items:center;font-size:13px;margin-top:6px}label.g span{text-align:right;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--h)}input[type=checkbox]{accent-color:var(--h)}select{width:100%;font:inherit;padding:7px;border:1px solid var(--g);border-radius:7px;background:#fff;color:var(--t)}
+.berkas{display:inline-block}.berkas input{position:absolute;opacity:0;width:1px;height:1px}audio{width:100%;margin-top:8px}
+@media(max-width:760px){body{grid-template-columns:1fr;grid-template-rows:58vh auto}#layar{height:58vh}aside{height:auto;border-left:0;border-top:1px solid var(--g)}}
+</style></head><body><main id="layar" aria-label="Tampilan 3D Bu Yati"></main><aside>
+<h1>Bu Yati</h1><p>Putar dengan menggeser, dekatkan dengan roda mouse.</p>
+<h2>Gerakan</h2><div class="baris" id="gerak"></div><div class="baris" style="margin-top:6px"><button type="button" id="main">Jeda</button></div>
+<h2>Ekspresi</h2><div class="baris" id="wajah"></div>
+<h2>Bentuk mulut</h2><div class="baris" id="vokal"></div>
+<h2>Suara</h2><label class="berkas">Pilih rekaman<input type="file" id="suara" accept="audio/*,video/mp4"></label><audio id="putar" controls hidden></audio>
+<h2>Kamera</h2><div class="baris" id="kamera"></div>
+<h2>Atur tulang</h2><select id="tulang" aria-label="Pilih tulang"></select>
+<label class="g">Angguk (X)<input type="range" id="rx" min="-150" max="150" value="0"><span>0°</span></label><label class="g">Putar (Y)<input type="range" id="ry" min="-150" max="150" value="0"><span>0°</span></label><label class="g">Miring (Z)<input type="range" id="rz" min="-150" max="150" value="0"><span>0°</span></label>
+<div class="baris" style="margin-top:8px"><button type="button" id="ulang">Kembalikan pose</button></div>
+<h2>Tampilan</h2><label class="c"><input type="checkbox" id="kerangka">Tampilkan tulang</label><label class="c"><input type="checkbox" id="plester" checked>Plester di dahi</label>
+<h2>File 3D</h2><div class="baris"><button type="button" id="simpan">Simpan GLB</button><label class="berkas">Buka GLB<input type="file" id="muat" accept=".glb"></label></div><p id="info" role="status" style="margin-top:8px"></p>
+</aside><script>__KODE__</script></body></html>

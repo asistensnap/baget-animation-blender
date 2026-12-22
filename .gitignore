@@ -1,0 +1,21 @@
+# paket dan sampah program: dipasang lagi dengan pasang.sh
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+*.part.*
+*.log
+# melebihi batas GitHub 100 MB, bisa dibuat lagi dari Script/blender3d
+04-Film/**/*.blend
+# pengaturan Blender lokal
+06-Repo/blender-user/
+# rahasia dan pengaturan pribadi
+.env
+.env.*
+*.key
+*-key
+.claude/settings.local.json
+Thumbs.db
+desktop.ini

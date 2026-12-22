@@ -1,0 +1,48 @@
+{
+ "nama": "Bu Yati",
+ "tinggi": 534,
+ "tanah": 543,
+ "bahu": [
+  75,
+  172
+ ],
+ "siku": [
+  78,
+  258
+ ],
+ "pinggul": [
+  95,
+  355
+ ],
+ "leher": [
+  66,
+  140
+ ],
+ "pergelangan": [
+  78,
+  508
+ ],
+ "tumit": [
+  53,
+  541
+ ],
+ "ujung": [
+  138,
+  542
+ ],
+ "garis_leher": [
+  52,
+  140,
+  0.371,
+  -0.929
+ ],
+ "ujung_rok": 489,
+ "mata": [
+  136.5,
+  99
+ ],
+ "pergelangan_tangan": [
+  99,
+  322
+ ]
+}
